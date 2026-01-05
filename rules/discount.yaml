@@ -1,0 +1,5 @@
+scope: sales
+parameter: discount
+unit: percent
+comparator: lte
+max_discount_pct: 10
