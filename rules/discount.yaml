@@ -2,4 +2,4 @@ scope: sales
 parameter: discount
 unit: percent
 comparator: lte
-max_discount_pct: 20
+max_discount_pct: 15
