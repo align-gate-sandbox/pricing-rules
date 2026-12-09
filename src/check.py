@@ -8,3 +8,7 @@ def max_discount():
 
 def allowed(requested_pct: float) -> bool:
     return requested_pct <= max_discount()
+
+
+def promo_valid(expires, today):
+    return today <= expires
